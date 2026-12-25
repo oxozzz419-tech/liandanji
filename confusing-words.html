@@ -1,120 +1,145 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="canonical" href="https://oxozzz419-tech.github.io/liandanji/confusing-words.html">
-  <title>國中英文 10 組易混淆單字：先測出你會錯的（附練習單）｜煉單雞</title>
-  <meta name="description" content="quiet 和 quite、desert 和 dessert 總是搞混？先做 10 題小測驗，只記你會錯的那幾組。附記憶提示與可列印練習單。">
-  <style>
-    body { margin: 0; background: #ECE6DA; color: #3F3A34; font: 1.0625rem/1.75 system-ui, sans-serif; }
-    main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-    h1, h2, a { color: #7D3A32; }
-    h1 { font-size: 1.75rem; line-height: 1.35; text-wrap: balance; }
-    h2 { font-size: 1.3rem; margin: 2.5rem 0 .5rem; }
-    .by { color: #6F685E; font-size: .9rem; }
-    ol, ul.g { padding: 0; list-style: none; }
-    #quiz { counter-reset: q; }
-    #quiz li { counter-increment: q; background: #fff; border: 3px solid #3F3A34; padding: .75rem 1rem 1rem; margin: 0 0 .75rem; }
-    #quiz p { margin: 0 0 .5rem; font-size: 1.15rem; font-weight: 600; }
-    #quiz p::before { content: counter(q) ". "; color: #6F685E; }
-    .opts { display: flex; gap: .75rem; }
-    button { flex: 1; min-height: 48px; font: 700 1.1rem system-ui, sans-serif; color: #3F3A34; background: #F6EFD9; border: 2px solid #3F3A34; border-radius: 0; cursor: pointer; }
-    button:focus-visible, a:focus-visible { outline: 3px solid #7D3A32; outline-offset: 2px; }
-    button[aria-pressed=true] { background: #3F3A34; color: #fff; }
-    #check { width: 100%; background: #7D3A32; color: #fff; }
-    #quiz .ok { background: #5C6B4A; color: #fff; }
-    #quiz .no { background: #fff; color: #7D3A32; border-color: #7D3A32; text-decoration: line-through; }
-    #result { font-weight: 700; min-height: 1.75em; }
-    .g li { padding: .75rem 1rem; border-top: 1px solid #BDB4A5; }
-    .g h3 { margin: 0; font-size: 1.15rem; }
-    .g p { margin: 0; }
-    .g .m { color: #6F685E; font-size: .95rem; }
-    .g .miss { background: #fff; border-left: 6px solid #7D3A32; }
-    .miss h3::after { content: "　你要記這組"; color: #7D3A32; font-size: .9rem; }
-    .btn { display: block; text-align: center; padding: .75rem; background: #7D3A32; color: #fff; font-weight: 700; text-decoration: none; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://oxozzz419-tech.github.io/liandanji/confusing-words.html">
+<title>國中英文 10 組易混淆單字：你會搞混幾組？（附練習單）｜煉單雞</title>
+<meta name="description" content="desert 和 dessert，哪一個可以吃？10 題翻卡小測驗，只記你會錯的那幾組國中易混淆單字。附記憶提示與免費可列印練習單。">
+<meta property="og:title" content="desert 和 dessert，哪一個可以吃？">
+<meta property="og:description" content="10 題翻卡小測驗，看你會搞混幾組。">
+<meta property="og:image" content="https://oxozzz419-tech.github.io/liandanji/img/hero.jpg">
+<meta name="theme-color" content="#3B2320">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFF0DB;color:#3B2320;font:1.0625rem/1.7 system-ui,sans-serif}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:900;line-height:1.3;text-wrap:balance}
+a{color:#8F3420}
+:focus-visible{outline:4px solid #2B6CB0;outline-offset:3px}
+.wrap{max-width:34rem;margin:0 auto}
+.btn{display:block;width:100%;min-height:56px;padding:.7rem 1rem;border:4px solid #3B2320;border-radius:0;background:#C23F23;color:#fff;font:900 1.2rem/1.4 system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #3B2320}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #3B2320}
+.btn.alt{background:#FFDA5A;color:#3B2320}
+.game{background:#C8693A;border-bottom:4px solid #3B2320}
+.bar{display:flex;gap:5px;align-items:center;padding:12px 14px;background:#3B2320}
+.bar i{flex:1;height:14px;background:#7A4A3A}.bar i.now{background:#FFF0DB}.bar i.ok{background:#FFDA5A}.bar i.no{background:#E8836A}
+.scene{position:relative;height:clamp(130px,25vh,230px);overflow:hidden}
+.scene img.bg{width:100%;height:100%;object-fit:cover;object-position:50% 32%;display:block}
+.ask{background:#FFF0DB;border-block:4px solid #3B2320;padding:12px 14px;text-align:center}
+.ask h2{font-size:1.6rem}.ask p{font-size:1.2rem;font-weight:600}
+.blank{display:inline-block;min-width:3.5em;border-bottom:3px solid #C23F23;color:#C23F23;font-weight:900;line-height:1.2}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px 14px 10px}
+.flip{height:172px;padding:0;border:0;background:none;perspective:700px;cursor:pointer;font:inherit;color:inherit}
+.flip>span{position:relative;display:block;height:100%;transform-style:preserve-3d;transition:transform .35s}
+.flip.open>span{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;border:4px solid #3B2320;background:#FFDA5A;box-shadow:0 6px 0 #3B2320;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face b{font-size:clamp(1.5rem,7.4vw,2rem);font-weight:900;line-height:1.2}
+.face small{font-size:.95rem;font-weight:700}
+.back{transform:rotateY(180deg);background:#FFF9EE}.back img{width:96px;height:96px}.back b{font-size:1.35rem}
+.good .back{background:#DDEBB8}.bad .back{background:#F8CFC2}
+.flip:disabled{cursor:default;opacity:1}
+.say{min-height:172px;padding:6px 14px 20px}
+.say p.tip{color:#fff;font-weight:700;text-align:center}
+.box{display:flex;gap:10px;align-items:center;background:#FFF9EE;border:4px solid #3B2320;padding:6px 12px;margin-bottom:12px}
+.box img{width:72px;height:72px;flex:none}.box strong{display:block;font-size:1.15rem;font-weight:900}.box p{line-height:1.45}
+.end{padding:20px 14px 26px;text-align:center}.end .btn{margin-top:14px}
+.end .top{background:#FFF0DB;border:4px solid #3B2320;padding:14px}.end .top img{width:150px;height:150px}.end h2{font-size:1.7rem}
+.miss{list-style:none;margin:14px 0 0;padding:0;text-align:left}.miss li{background:#FFF9EE;border:4px solid #3B2320;padding:10px 12px;margin-bottom:10px}.miss b{font-size:1.2rem;font-weight:900}
+article{padding:2rem 1.1rem 3rem}article h2{font-size:1.4rem;margin:2.2rem 0 .5rem}article h1{font-size:1.7rem;margin-bottom:.6rem}article p+p{margin-top:.8rem}
+summary{cursor:pointer;font-weight:900;font-size:1.15rem;padding:.8rem 1rem;background:#FFDA5A;border:4px solid #3B2320}
+.list{list-style:none;margin:0;padding:0}.list li{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:3px solid #E5CBA8}
+.list .pics{flex:none;width:76px;text-align:center}.list img{display:block;margin:auto}.list h3{font-size:1.15rem}.list .m{font-weight:700;color:#8A4A2C}.list p{line-height:1.5;margin:0!important}
+.yn{display:block;font:900 1.35rem/1.2 system-ui,sans-serif;color:#C23F23;padding:8px 0}
+.steps{padding-left:1.3rem}.steps li{margin-bottom:.5rem}
+.by{font-size:.9rem;color:#7A5140}
+@media (max-height:700px){.flip{height:140px}.back img{width:72px;height:72px}.say{min-height:150px}}
+@media (prefers-reduced-motion:reduce){.flip>span{transition:none}.btn:active{transform:none}}
+</style>
 </head>
 <body>
 <main>
-  <nav aria-label="網站導覽"><a href="index.html">煉單雞首頁</a></nav>
-  <h1>國中英文 10 組易混淆單字：先測出你會錯的，再記差別</h1>
-  <p class="by">更新日期：2026-12-25　作者：煉單雞作者<br>本文由作者整理，並使用 AI 協助草稿。</p>
-  <p>兩個字你都背過，考卷上放在一起卻選錯了。先別急著背整張表，做完下面 10 題，<strong>只記你答錯的</strong>。</p>
-  <p>第一題就放 quiet 和 quite，因為這是我們真的搞混過的一組。兩個字用的字母一模一樣，只差最後的 et 和 te 對調。</p>
+<section class="game" aria-label="10 題小測驗"><div class="wrap" id="game">
+  <div class="scene"><img class="bg" src="img/hero.jpg" alt="小雞坐在書桌前想單字" width="1080" height="720"></div>
+  <div class="ask"><h2>你會搞混幾組？</h2><noscript><p>小測驗需要開啟 JavaScript，也可以直接看下面的整理或下載練習單。</p></noscript></div>
+</div></section>
 
-  <h2>第一步：先測，不要先看答案</h2>
-  <ol id="quiz">
-<li data-a="0"><p lang="en">Please be <span class=blank>____</span> in the library.</p><div class="opts" lang="en"><button type="button" aria-pressed="false">quiet</button><button type="button" aria-pressed="false">quite</button></div></li>
-<li data-a="0"><p lang="en">It is very hot in <span class=blank>____</span>.</p><div class="opts" lang="en"><button type="button" aria-pressed="false">summer</button><button type="button" aria-pressed="false">supper</button></div></li>
-<li data-a="0"><p lang="en">I can <span class=blank>____</span> the birds.</p><div class="opts" lang="en"><button type="button" aria-pressed="false">hear</button><button type="button" aria-pressed="false">here</button></div></li>
-<li data-a="0"><p lang="en">We need <span class=blank>____</span> to make bread.</p><div class="opts" lang="en"><button type="button" aria-pressed="false">flour</button><button type="button" aria-pressed="false">flower</button></div></li>
-<li data-a="1"><p lang="en">Open your <span class=blank>____</span> and say “ah.”</p><div class="opts" lang="en"><button type="button" aria-pressed="false">mouse</button><button type="button" aria-pressed="false">mouth</button></div></li>
-<li data-a="0"><p lang="en">Dad is cooking in the <span class=blank>____</span>.</p><div class="opts" lang="en"><button type="button" aria-pressed="false">kitchen</button><button type="button" aria-pressed="false">kitten</button></div></li>
-<li data-a="0"><p lang="en">I ate a <span class=blank>____</span> after school.</p><div class="opts" lang="en"><button type="button" aria-pressed="false">snack</button><button type="button" aria-pressed="false">snake</button></div></li>
-<li data-a="1"><p lang="en">I don’t know <span class=blank>____</span> he will come.</p><div class="opts" lang="en"><button type="button" aria-pressed="false">weather</button><button type="button" aria-pressed="false">whether</button></div></li>
-<li data-a="1"><p lang="en">A triangle has three <span class=blank>____</span>.</p><div class="opts" lang="en"><button type="button" aria-pressed="false">angels</button><button type="button" aria-pressed="false">angles</button></div></li>
-<li data-a="1"><p lang="en">We had ice cream for <span class=blank>____</span>.</p><div class="opts" lang="en"><button type="button" aria-pressed="false">desert</button><button type="button" aria-pressed="false">dessert</button></div></li>
+<article class="wrap">
+  <h1>國中英文 10 組易混淆單字：先測，再背</h1>
+  <p>兩個字你都背過，考卷上放在一起卻選錯了。先別急著背整張表，玩完上面 10 題，<strong>只記你答錯的</strong>。</p>
+  <p>quiet 和 quite 就是我們真的搞混過的一組。兩個字用的字母一模一樣，只差最後的 et 和 te 對調。</p>
+
+  <h2>10 組差別整理</h2>
+  <details><summary>打開看答案（建議先玩完）</summary>
+  <ul class="list">
+<li><div class="pics"><img src="img/desert.png" alt="" width="72" height="72" loading="lazy"><img src="img/dessert.png" alt="" width="72" height="72" loading="lazy"></div><div><h3 lang="en">desert／dessert</h3><p class="m">沙漠／甜點</p><p>dessert 有兩個 s，因為甜點想吃兩份</p></div></li>
+<li><div class="pics"><img src="img/quiet.png" alt="" width="72" height="72" loading="lazy"><img src="img/quite.png" alt="" width="72" height="72" loading="lazy"></div><div><h3 lang="en">quiet／quite／quit</h3><p class="m">安靜的／相當／停止</p><p>quiet 結尾是 et，念起來兩拍；quite 結尾是 te，念一拍；quit 沒有 e</p></div></li>
+<li><div class="pics"><img src="img/flour.png" alt="" width="72" height="72" loading="lazy"><img src="img/flower.png" alt="" width="72" height="72" loading="lazy"></div><div><h3 lang="en">flour／flower</h3><p class="m">麵粉／花</p><p>發音相同，只能靠句子分；做麵包的是 flour</p></div></li>
+<li><div class="pics"><img src="img/hear.png" alt="" width="72" height="72" loading="lazy"><img src="img/here.png" alt="" width="72" height="72" loading="lazy"></div><div><h3 lang="en">hear／here</h3><p class="m">聽到／這裡</p><p>hear 裡面有 ear（耳朵）</p></div></li>
+<li><div class="pics"><img src="img/snack.png" alt="" width="72" height="72" loading="lazy"><img src="img/snake.png" alt="" width="72" height="72" loading="lazy"></div><div><h3 lang="en">snack／snake</h3><p class="m">點心／蛇</p><p>snake 結尾有 e，a 念長音，跟 cake 一樣</p></div></li>
+<li><div class="pics"><img src="img/mouse.png" alt="" width="72" height="72" loading="lazy"><img src="img/mouth.png" alt="" width="72" height="72" loading="lazy"></div><div><h3 lang="en">mouse／mouth</h3><p class="m">老鼠／嘴巴</p><p>mouth 結尾是 th，念的時候舌尖要碰到牙齒</p></div></li>
+<li><div class="pics"><img src="img/kitchen.png" alt="" width="72" height="72" loading="lazy"><img src="img/cat.png" alt="" width="72" height="72" loading="lazy"></div><div><h3 lang="en">kitchen／kitten</h3><p class="m">廚房／小貓</p><p>kitchen 裡有 ch，chef（主廚）也有</p></div></li>
+<li><div class="pics"><img src="img/summer.png" alt="" width="72" height="72" loading="lazy"><img src="img/supper.png" alt="" width="72" height="72" loading="lazy"></div><div><h3 lang="en">summer／supper</h3><p class="m">夏天／晚餐</p><p>supper 有兩個 p，像桌上兩個盤子（plate）</p></div></li>
+<li><div class="pics"><img src="img/angel.png" alt="" width="72" height="72" loading="lazy"><img src="img/triangle.png" alt="" width="72" height="72" loading="lazy"></div><div><h3 lang="en">angel／angle</h3><p class="m">天使／角度</p><p>angle 結尾是 gle，跟 triangle（三角形）一樣</p></div></li>
+<li><div class="pics"><img src="img/weather.png" alt="" width="72" height="72" loading="lazy"><span class="yn" aria-hidden="true">Yes?<br>No?</span></div><div><h3 lang="en">weather／whether</h3><p class="m">天氣／是否</p><p>whether 開頭是 wh，跟 what、when 一樣</p></div></li>
+  </ul></details>
+
+  <h2>怎麼真的記住</h2>
+  <ol class="steps">
+    <li><strong>先分開，再放一起。</strong>我們的建議：兩個字都不熟時，先學一個，隔天再學另一個。</li>
+    <li><strong>隔幾天再測一次。</strong>今天、兩三天後、一週後各測一次。<a href="https://ifp.nyu.edu/2020/journal-article-abstracts/s10648-020-09572-8/">一項整理 29 篇研究的分析</a>發現，把測驗分散開來，比集中連續做更能記住。</li>
+    <li><strong>連句子一起看。</strong>考題考的是句子，不是單字表。</li>
   </ol>
-  <button id="check" type="button">對答案</button>
-  <p id="result" role="status"></p>
-  <noscript><p>答案：1 quiet、2 summer、3 hear、4 flour、5 mouth、6 kitchen、7 snack、8 whether、9 angles、10 dessert</p></noscript>
-
-  <h2>第二步：只看你答錯的</h2>
-  <ul class="g" id="groups">
-<li><h3 lang="en">quiet／quite／quit</h3><p class="m">安靜的／相當／停止</p><p>quiet 結尾是 et，念起來兩拍；quite 結尾是 te，念一拍；quit 沒有 e</p></li>
-<li><h3 lang="en">summer／supper</h3><p class="m">夏天／晚餐</p><p>supper 有兩個 p，像桌上兩個盤子（plate）</p></li>
-<li><h3 lang="en">hear／here</h3><p class="m">聽到／這裡</p><p>hear 裡面有 ear（耳朵）</p></li>
-<li><h3 lang="en">flour／flower</h3><p class="m">麵粉／花</p><p>發音相同，只能靠句子分；做麵包的是 flour</p></li>
-<li><h3 lang="en">mouse／mouth</h3><p class="m">老鼠／嘴巴</p><p>mouth 結尾是 th，念的時候舌尖要碰到牙齒</p></li>
-<li><h3 lang="en">kitchen／kitten</h3><p class="m">廚房／小貓</p><p>kitchen 裡有 ch，chef（主廚）也有</p></li>
-<li><h3 lang="en">snack／snake</h3><p class="m">點心／蛇</p><p>snake 結尾有 e，a 念長音，跟 cake 一樣</p></li>
-<li><h3 lang="en">weather／whether</h3><p class="m">天氣／是否</p><p>whether 開頭是 wh，跟 what、when 一樣</p></li>
-<li><h3 lang="en">angel／angle</h3><p class="m">天使／角度</p><p>angle 結尾是 gle，跟 triangle（三角形）一樣</p></li>
-<li><h3 lang="en">desert／dessert</h3><p class="m">沙漠／甜點</p><p>dessert 有兩個 s，因為甜點想吃兩份</p></li>
-  </ul>
-
-  <h2>第三步：先分開，再放在一起</h2>
-  <p>我們的建議：如果一組裡兩個字你都不熟，先學其中一個，隔天再學另一個。兩個都認得了，才放在一起比。</p>
-
-  <h2>第四步：隔幾天再測一次</h2>
-  <p>今天、兩三天後、一週後，各做一次同樣的測驗。<a href="https://ifp.nyu.edu/2020/journal-article-abstracts/s10648-020-09572-8/">一項整理 29 篇研究的分析</a>發現，把測驗分散開來，比集中連續做更能記住。連續兩次答對的，就可以先放下。</p>
-
-  <h2>常見錯誤</h2>
-  <ul>
-    <li><strong>整張表一起背</strong>：時間都花在本來就會的字上。</li>
-    <li><strong>只看中文意思</strong>：考題考的是句子，要連句子一起看。</li>
-    <li><strong>答對一次就不管</strong>：隔幾天還記得，才算會。</li>
-  </ul>
 
   <h2>免費練習單</h2>
-  <p>A4 兩頁，一頁題目、一頁解答，可以重複做三次。直接下載，不用留資料。</p>
-  <p><a class="btn" href="practice-01.pdf">下載練習單 01（PDF）</a></p>
+  <p>A4 兩頁，一頁題目、一頁解答，可以重複做三次。不用留資料。</p>
+  <p><a class="btn alt" href="practice-01.pdf">下載練習單（PDF）</a></p>
 
   <h2>想練更多組</h2>
-  <p>煉單雞是我做的 iPhone 背單字 App，裡面有易混淆字練習，也會安排複習時間。目前免費，不用註冊。</p>
+  <p>煉單雞是我做的 iPhone 背單字 App，裡面有更多易混淆字練習，也會安排複習時間。目前免費，不用註冊。</p>
   <p><a class="btn" href="https://apps.apple.com/app/apple-store/id6842437650?pt=129921364&amp;ct=web&amp;mt=8">在 App Store 下載煉單雞</a></p>
+
+  <p class="by" style="margin-top:2.5rem">更新日期：2026-12-25　作者：煉單雞作者<br>本文由作者整理，並使用 AI 協助草稿。</p>
+  <p class="by"><a href="index.html">煉單雞首頁</a></p>
+</article>
 </main>
 <script>
-  const items = [...document.querySelectorAll('#quiz li')];
-  const groups = document.querySelectorAll('#groups li');
-  const result = document.getElementById('result');
-  items.forEach(li => li.querySelectorAll('button').forEach(b => b.onclick = () => {
-    li.querySelectorAll('button').forEach(o => { o.setAttribute('aria-pressed', o === b); o.className = ''; });
-  }));
-  document.getElementById('check').onclick = () => {
-    const left = items.filter(li => !li.querySelector('[aria-pressed=true]')).length;
-    if (left) { result.textContent = `還有 ${left} 題沒選，不確定也先猜一個。`; return; }
-    let score = 0;
-    items.forEach((li, i) => {
-      const b = li.querySelectorAll('button'), right = b[li.dataset.a];
-      const ok = right.getAttribute('aria-pressed') === 'true';
-      b.forEach(o => o.className = o === right ? 'ok' : o.getAttribute('aria-pressed') === 'true' ? 'no' : '');
-      groups[i].classList.toggle('miss', !ok);
-      score += ok;
-    });
-    result.textContent = score === 10 ? '10 題全對！過幾天再測一次，還記得就是真的會了。' : `答對 ${score} 題。下面標出來的 ${10 - score} 組，就是你要記的。`;
-  };
+const ALL=[{"o":[["desert","沙漠","desert"],["dessert","甜點","dessert"]],"a":1,"h":"哪一個可以吃？","s":"We had ice cream for ____.","g":"desert／dessert","t":"dessert 有兩個 s，因為甜點想吃兩份"},{"o":[["quiet","安靜的","quiet"],["quite","相當","quite"]],"a":0,"h":"在圖書館要怎麼樣？","s":"Please be ____ in the library.","g":"quiet／quite／quit","t":"quiet 結尾是 et，念起來兩拍；quite 結尾是 te，念一拍；quit 沒有 e"},{"o":[["flour","麵粉","flour"],["flower","花","flower"]],"a":0,"h":"做麵包要用哪一個？","s":"We need ____ to make bread.","g":"flour／flower","t":"發音相同，只能靠句子分；做麵包的是 flour"},{"o":[["hear","聽到","hear"],["here","這裡","here"]],"a":0,"h":"哪一個要用耳朵？","s":"I can ____ the birds.","g":"hear／here","t":"hear 裡面有 ear（耳朵）"},{"o":[["snack","點心","snack"],["snake","蛇","snake"]],"a":0,"h":"放學後吃了什麼？","s":"I ate a ____ after school.","g":"snack／snake","t":"snake 結尾有 e，a 念長音，跟 cake 一樣"},{"o":[["mouse","老鼠","mouse"],["mouth","嘴巴","mouth"]],"a":1,"h":"看醫生時要張開什麼？","s":"Open your ____ and say “ah.”","g":"mouse／mouth","t":"mouth 結尾是 th，念的時候舌尖要碰到牙齒"},{"o":[["kitchen","廚房","kitchen"],["kitten","小貓","cat"]],"a":0,"h":"爸爸在哪裡煮飯？","s":"Dad is cooking in the ____.","g":"kitchen／kitten","t":"kitchen 裡有 ch，chef（主廚）也有"},{"o":[["summer","夏天","summer"],["supper","晚餐","supper"]],"a":0,"h":"什麼時候很熱？","s":"It is very hot in ____.","g":"summer／supper","t":"supper 有兩個 p，像桌上兩個盤子（plate）"},{"o":[["angels","天使","angel"],["angles","角度","triangle"]],"a":1,"h":"三角形有三個什麼？","s":"A triangle has three ____.","g":"angel／angle","t":"angle 結尾是 gle，跟 triangle（三角形）一樣"},{"o":[["weather","天氣","weather"],["whether","是否",""]],"a":1,"h":"不知道他會不會來","s":"I don’t know ____ he will come.","g":"weather／whether","t":"whether 開頭是 wh，跟 what、when 一樣"}];
+const APP='https://apps.apple.com/app/apple-store/id6842437650?pt=129921364&amp;ct=web&amp;mt=8'.replace(/&amp;/g,'&'),game=document.getElementById('game');
+let run,at,res;
+const fill=(s,w)=>s.replace('____','<span class="blank">'+(w||'&nbsp;')+'</span>');
+function start(list){run=list;at=0;res=[];show();}
+function show(focus){
+  const q=run[at],order=Math.random()<.5?[0,1]:[1,0];
+  game.innerHTML=`<div class="bar" role="img" aria-label="第 ${at+1} 題，共 ${run.length} 題">${run.map((_,i)=>`<i class="${i<at?(res[i]?'ok':'no'):i===at?'now':''}"></i>`).join('')}</div>
+  <div class="scene"><img class="bg" src="img/hero.jpg" alt="" width="1080" height="720"></div>
+  <div class="ask"><h2 tabindex="-1">${q.h}</h2><p lang="en">${fill(q.s)}</p></div>
+  <div class="two">${order.map(i=>{const [w,m,p]=q.o[i];return `<button type="button" class="flip" data-i="${i}" aria-label="${w}"><span><span class="face"><b lang="en">${w}</b></span><span class="face back" aria-hidden="true">${p?`<img src="img/${p}.png" alt="">`:'<span class="yn">Yes?<br>No?</span>'}<b lang="en">${w}</b><small>${m}</small></span></span></button>`}).join('')}</div>
+  <div class="say" role="status"><p class="tip">第 ${at+1} 題，共 ${run.length} 題。點一張翻開</p></div>`;
+  game.querySelectorAll('.flip').forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+  if(focus)game.querySelector('.ask [tabindex]').focus({preventScroll:true});
+}
+function pick(i){
+  const q=run[at],ok=i===q.a;res[at]=ok;
+  game.querySelectorAll('.flip').forEach(b=>{const n=+b.dataset.i;b.disabled=true;b.classList.add('open');if(n===q.a)b.classList.add('good');else if(n===i)b.classList.add('bad');b.setAttribute('aria-label',q.o[n][0]+' '+q.o[n][1]);});
+  game.querySelector('.ask p').innerHTML=fill(q.s,q.o[q.a][0]);
+  game.querySelector('.bar i.now').className=ok?'ok':'no';
+  game.querySelector('.say').innerHTML=`<div class="box"><img src="img/${ok?'joy':'quite'}.png" alt=""><p><strong>${ok?'答對了！':'差一點，是 '+q.o[q.a][0]}</strong>${q.t}</p></div><button type="button" class="btn">${at+1<run.length?'下一題':'看結果'}</button>`;
+  const n=game.querySelector('.say .btn');n.onclick=()=>{at++;at<run.length?show(true):end();};n.focus({preventScroll:true});
+  n.scrollIntoView({block:'nearest'});
+}
+function end(){
+  const miss=run.filter((_,i)=>!res[i]),n=run.length-miss.length;
+  game.innerHTML=`<div class="end"><div class="top"><img src="img/${miss.length?'proud':'win'}.png" alt=""><h2 tabindex="-1">${miss.length?`答對 ${n} 題，抓到 ${miss.length} 組！`:'全部答對！'}</h2><p>${miss.length?'只要記住下面這幾組就好。':'過幾天再來一次，還記得就是真的會了。'}</p></div>
+  ${miss.length?`<ul class="miss">${miss.map(q=>`<li><b lang="en">${q.g}</b><br>${q.t}</li>`).join('')}</ul><button type="button" class="btn" id="re">再練這 ${miss.length} 組</button>`:''}
+  <a class="btn${miss.length?' alt':''}" href="${APP}">用煉單雞練更多組</a>
+  <a class="btn alt" href="practice-01.pdf">下載免費練習單</a>
+  <button type="button" class="btn alt" id="all">從頭再玩一次</button></div>`;
+  if(miss.length)document.getElementById('re').onclick=()=>{start(miss);top0();};
+  document.getElementById('all').onclick=()=>{start(ALL);top0();};
+  game.querySelector('h2').focus({preventScroll:true});top0();
+}
+const top0=()=>window.scrollTo(0,0);
+start(ALL);
 </script>
 </body>
 </html>
