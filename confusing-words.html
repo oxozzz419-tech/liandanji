@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="canonical" href="https://oxozzz419-tech.github.io/liandanji/confusing-words.html">
 <title>國中英文 10 組易混淆單字：你會搞混幾組？（附練習單）｜煉單雞</title>
-<meta name="description" content="desert 和 dessert，哪一個可以吃？10 題翻卡小測驗，只記你會錯的那幾組國中易混淆單字。附記憶提示與免費可列印練習單。">
+<meta name="description" content="desert 和 dessert，哪一個可以吃？10 題小雞跑酷選門，只記你會錯的那幾組國中易混淆單字。附記憶提示與免費可列印練習單。">
 <meta property="og:title" content="desert 和 dessert，哪一個可以吃？">
-<meta property="og:description" content="10 題翻卡小測驗，看你會搞混幾組。">
+<meta property="og:description" content="幫小雞選對門，看你會搞混幾組。">
 <meta property="og:image" content="https://oxozzz419-tech.github.io/liandanji/img/hero.jpg">
 <meta name="theme-color" content="#3B2320">
 <style>
@@ -20,31 +20,42 @@ a{color:#8F3420}
 .btn{display:block;width:100%;min-height:56px;padding:.7rem 1rem;border:4px solid #3B2320;border-radius:0;background:#C23F23;color:#fff;font:900 1.2rem/1.4 system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #3B2320}
 .btn:active{transform:translateY(4px);box-shadow:0 2px 0 #3B2320}
 .btn.alt{background:#FFDA5A;color:#3B2320}
-.game{background:#C8693A;border-bottom:4px solid #3B2320}
-.bar{display:flex;gap:5px;align-items:center;padding:12px 14px;background:#3B2320}
-.bar i{flex:1;height:14px;background:#7A4A3A}.bar i.now{background:#FFF0DB}.bar i.ok{background:#FFDA5A}.bar i.no{background:#E8836A}
-.scene{position:relative;height:clamp(130px,25vh,230px);overflow:hidden}
-.scene img.bg{width:100%;height:100%;object-fit:cover;object-position:50% 32%;display:block}
-.ask{background:#FFF0DB;border-block:4px solid #3B2320;padding:12px 14px;text-align:center}
-.ask h2{font-size:1.6rem}.ask p{font-size:1.2rem;font-weight:600}
+.game{background:#C8693A repeating-conic-gradient(#C0622F 0 25%,#C8693A 0 50%) 0 0/48px 48px;border-bottom:4px solid #3B2320;overflow:hidden}
+#game{max-width:46rem}[hidden]{display:none!important}
+.bar{display:flex;gap:4px;align-items:center;padding:6px 14px;background:#3B2320}
+.cells{flex:1;display:flex;gap:5px}.bar i{flex:1;height:14px;background:#7A4A3A}.bar i.now{background:#FFF0DB}.bar i.ok{background:#FFDA5A}.bar i.no{background:#E8836A}
+.bar button{flex:none;min-width:48px;height:44px;padding:0 6px;border:3px solid #7A4A3A;border-radius:0;background:none;color:#E5CBA8;font:700 .9rem/1 system-ui,sans-serif;text-decoration:line-through;cursor:pointer}
+.bar button[aria-pressed=true]{background:#FFDA5A;border-color:#FFDA5A;color:#3B2320;text-decoration:none}
+.ask{background:#FFF0DB;border-bottom:4px solid #3B2320;padding:8px 14px 10px;text-align:center}
+.ask h2{font-size:1.5rem}.ask p{font-size:1.2rem;font-weight:600}
 .blank{display:inline-block;min-width:3.5em;border-bottom:3px solid #C23F23;color:#C23F23;font-weight:900;line-height:1.2}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px 14px 10px}
-.flip{height:172px;padding:0;border:0;background:none;perspective:700px;cursor:pointer;font:inherit;color:inherit}
-.flip>span{position:relative;display:block;height:100%;transform-style:preserve-3d;transition:transform .35s}
-.flip.open>span{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;border:4px solid #3B2320;background:#FFDA5A;box-shadow:0 6px 0 #3B2320;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-.face b{font-size:clamp(1.5rem,7.4vw,2rem);font-weight:900;line-height:1.2}
-.face small{font-size:.95rem;font-weight:700}
-.back{transform:rotateY(180deg);background:#FFF9EE}.back img{width:96px;height:96px}.back b{font-size:1.35rem}
-.good .back{background:#DDEBB8}.bad .back{background:#F8CFC2}
-.flip:disabled{cursor:default;opacity:1}
-.say{min-height:172px;padding:6px 14px 20px}
-.say p.tip{color:#fff;font-weight:700;text-align:center}
-.box{display:flex;gap:10px;align-items:center;background:#FFF9EE;border:4px solid #3B2320;padding:6px 12px;margin-bottom:12px}
-.box img{width:72px;height:72px;flex:none}.box strong{display:block;font-size:1.15rem;font-weight:900}.box p{line-height:1.45}
-.end{padding:20px 14px 26px;text-align:center}.end .btn{margin-top:14px}
-.end .top{background:#FFF0DB;border:4px solid #3B2320;padding:14px}.end .top img{width:150px;height:150px}.end h2{font-size:1.7rem}
+.scene{--k:1;position:relative;height:clamp(250px,43vh,360px);overflow:hidden;border-bottom:4px solid #3B2320;background:#96D6EC;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.scene canvas{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+.scene>.loadpic{width:100%;height:100%;object-fit:cover}
+.hud{position:absolute;left:10px;top:8px;display:flex;align-items:center;gap:6px;padding:2px 10px 2px 6px;background:#FFF0DB;border:3px solid #3B2320;pointer-events:none}.hud img{width:24px;height:24px}.hud b{font-weight:900;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.streak{position:absolute;right:10px;top:8px;padding:3px 10px;background:#C23F23;border:3px solid #3B2320;color:#fff;font-weight:900;pointer-events:none}
+.doors{position:absolute;left:0;top:0;width:0;height:0}
+.door{position:absolute;left:0;top:calc(var(--y)*var(--k)*1px);width:calc(136px*var(--k));height:calc(112px*var(--k));padding:0;border:0;background:none;cursor:pointer;perspective:500px;font:inherit}
+.door img,.door .hole{position:absolute;left:21%;top:0;width:58%;height:100%}
+.door img{transform-origin:0 50%;transition:transform .28s ease-in}
+.door .hole{left:23%;width:54%;background:radial-gradient(#FFE9A8,#C8693A 45%,#3B2320 75%);border:4px solid #3B2320}
+.door b{position:absolute;left:0;right:0;top:24%;margin:auto;width:max-content;min-width:86%;padding:0 6px;background:#FFF9EE;border:3px solid #3B2320;color:#3B2320;font-weight:900;font-size:clamp(1.2rem,calc(27px*var(--k)),1.8rem);line-height:1.35;text-align:center;box-shadow:0 4px 0 #3B2320}
+.door:disabled{opacity:1;cursor:default}.door.sel b{background:#FFDA5A}
+.door.open img{transform:rotateY(-82deg)}.door.nope b{background:#F2A08C;transform:rotate(-6deg)}
+.cover{position:absolute;inset:0;display:grid;place-items:end center;padding:0 24px calc(118px*var(--k));pointer-events:none}.cover .btn{max-width:15rem;pointer-events:auto;font-size:1.4rem;animation:beat 1.2s ease-in-out infinite}
+.say{min-height:166px;padding:12px 14px 18px}.say p.tip{color:#fff;font-weight:700;text-align:center}
+.box{display:flex;gap:12px;align-items:center;background:#FFF9EE;border:4px solid #3B2320;padding:8px 12px;margin-bottom:10px;animation:rise .25s ease-out}
+.box p{line-height:1.45}.box strong{display:block;font-weight:900;font-size:1.1rem}
+.duo{flex:none;display:flex;gap:6px}.duo span{display:flex;flex-direction:column;align-items:center;width:66px;opacity:.6;line-height:1.25}.duo .hit{opacity:1}.duo img{width:46px;height:46px}.duo b{font-size:.92rem;font-weight:900}.duo small{font-size:.85rem}.duo .yn{height:46px;padding:4px 0;font-size:1rem}
+.end{padding:18px 14px 26px;text-align:center}.end .btn{margin-top:14px}
+.end .top{background:#FFF0DB;border:4px solid #3B2320;padding:12px}.end .top>img{width:140px;height:140px;animation:pop .5s ease-out,jump 1.2s .5s infinite}.end h2{font-size:1.7rem}
+.gold{display:flex;justify-content:center;align-items:center;gap:6px;font-weight:900;font-size:1.15rem}.gold img{width:26px;height:26px}
 .miss{list-style:none;margin:14px 0 0;padding:0;text-align:left}.miss li{background:#FFF9EE;border:4px solid #3B2320;padding:10px 12px;margin-bottom:10px}.miss b{font-size:1.2rem;font-weight:900}
+.burst{position:fixed;z-index:9;pointer-events:none}
+@keyframes pop{from{transform:scale(.3)}65%{transform:scale(1.18)}}
+@keyframes rise{from{transform:translateY(20px);opacity:0}}
+@keyframes jump{50%{transform:translateY(-10px)}}
+@keyframes beat{50%{transform:scale(1.05)}}
 article{padding:2rem 1.1rem 3rem}article h2{font-size:1.4rem;margin:2.2rem 0 .5rem}article h1{font-size:1.7rem;margin-bottom:.6rem}article p+p{margin-top:.8rem}
 summary{cursor:pointer;font-weight:900;font-size:1.15rem;padding:.8rem 1rem;background:#FFDA5A;border:4px solid #3B2320}
 .list{list-style:none;margin:0;padding:0}.list li{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:3px solid #E5CBA8}
@@ -52,14 +63,13 @@ summary{cursor:pointer;font-weight:900;font-size:1.15rem;padding:.8rem 1rem;back
 .yn{display:block;font:900 1.35rem/1.2 system-ui,sans-serif;color:#C23F23;padding:8px 0}
 .steps{padding-left:1.3rem}.steps li{margin-bottom:.5rem}
 .by{font-size:.9rem;color:#7A5140}
-@media (max-height:700px){.flip{height:140px}.back img{width:72px;height:72px}.say{min-height:150px}}
-@media (prefers-reduced-motion:reduce){.flip>span{transition:none}.btn:active{transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main>
 <section class="game" aria-label="10 題小測驗"><div class="wrap" id="game">
-  <div class="scene"><img class="bg" src="img/hero.jpg" alt="小雞坐在書桌前想單字" width="1080" height="720"></div>
+  <div class="scene"><img src="img/hero.jpg" alt="小雞坐在書桌前想單字" width="1080" height="720" class="loadpic"></div>
   <div class="ask"><h2>你會搞混幾組？</h2><noscript><p>小測驗需要開啟 JavaScript，也可以直接看下面的整理或下載練習單。</p></noscript></div>
 </div></section>
 
@@ -104,42 +114,178 @@ summary{cursor:pointer;font-weight:900;font-size:1.15rem;padding:.8rem 1rem;back
 </main>
 <script>
 const ALL=[{"o":[["desert","沙漠","desert"],["dessert","甜點","dessert"]],"a":1,"h":"哪一個可以吃？","s":"We had ice cream for ____.","g":"desert／dessert","t":"dessert 有兩個 s，因為甜點想吃兩份"},{"o":[["quiet","安靜的","quiet"],["quite","相當","quite"]],"a":0,"h":"在圖書館要怎麼樣？","s":"Please be ____ in the library.","g":"quiet／quite／quit","t":"quiet 結尾是 et，念起來兩拍；quite 結尾是 te，念一拍；quit 沒有 e"},{"o":[["flour","麵粉","flour"],["flower","花","flower"]],"a":0,"h":"做麵包要用哪一個？","s":"We need ____ to make bread.","g":"flour／flower","t":"發音相同，只能靠句子分；做麵包的是 flour"},{"o":[["hear","聽到","hear"],["here","這裡","here"]],"a":0,"h":"哪一個要用耳朵？","s":"I can ____ the birds.","g":"hear／here","t":"hear 裡面有 ear（耳朵）"},{"o":[["snack","點心","snack"],["snake","蛇","snake"]],"a":0,"h":"放學後吃了什麼？","s":"I ate a ____ after school.","g":"snack／snake","t":"snake 結尾有 e，a 念長音，跟 cake 一樣"},{"o":[["mouse","老鼠","mouse"],["mouth","嘴巴","mouth"]],"a":1,"h":"看醫生時要張開什麼？","s":"Open your ____ and say “ah.”","g":"mouse／mouth","t":"mouth 結尾是 th，念的時候舌尖要碰到牙齒"},{"o":[["kitchen","廚房","kitchen"],["kitten","小貓","cat"]],"a":0,"h":"爸爸在哪裡煮飯？","s":"Dad is cooking in the ____.","g":"kitchen／kitten","t":"kitchen 裡有 ch，chef（主廚）也有"},{"o":[["summer","夏天","summer"],["supper","晚餐","supper"]],"a":0,"h":"什麼時候很熱？","s":"It is very hot in ____.","g":"summer／supper","t":"supper 有兩個 p，像桌上兩個盤子（plate）"},{"o":[["angels","天使","angel"],["angles","角度","triangle"]],"a":1,"h":"三角形有三個什麼？","s":"A triangle has three ____.","g":"angel／angle","t":"angle 結尾是 gle，跟 triangle（三角形）一樣"},{"o":[["weather","天氣","weather"],["whether","是否",""]],"a":1,"h":"不知道他會不會來","s":"I don’t know ____ he will come.","g":"weather／whether","t":"whether 開頭是 wh，跟 what、when 一樣"}];
-const APP='https://apps.apple.com/app/apple-store/id6842437650?pt=129921364&amp;ct=web&amp;mt=8'.replace(/&amp;/g,'&'),game=document.getElementById('game');
-let run,at,res;
+const APP='https://apps.apple.com/app/apple-store/id6842437650?pt=129921364&ct=web&mt=8',game=document.getElementById('game'),$=q=>game.querySelector(q);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let run,at,res,streak=0,coins=0,best=0,sfx=true;
+try{sfx=localStorage.getItem('sfx')!=='0';best=+localStorage.getItem('best')||0}catch(e){}
 const fill=(s,w)=>s.replace('____','<span class="blank">'+(w||'&nbsp;')+'</span>');
-function start(list){run=list;at=0;res=[];show();}
-function show(focus){
-  const q=run[at],order=Math.random()<.5?[0,1]:[1,0];
-  game.innerHTML=`<div class="bar" role="img" aria-label="第 ${at+1} 題，共 ${run.length} 題">${run.map((_,i)=>`<i class="${i<at?(res[i]?'ok':'no'):i===at?'now':''}"></i>`).join('')}</div>
-  <div class="scene"><img class="bg" src="img/hero.jpg" alt="" width="1080" height="720"></div>
-  <div class="ask"><h2 tabindex="-1">${q.h}</h2><p lang="en">${fill(q.s)}</p></div>
-  <div class="two">${order.map(i=>{const [w,m,p]=q.o[i];return `<button type="button" class="flip" data-i="${i}" aria-label="${w}"><span><span class="face"><b lang="en">${w}</b></span><span class="face back" aria-hidden="true">${p?`<img src="img/${p}.png" alt="">`:'<span class="yn">Yes?<br>No?</span>'}<b lang="en">${w}</b><small>${m}</small></span></span></button>`}).join('')}</div>
-  <div class="say" role="status"><p class="tip">第 ${at+1} 題，共 ${run.length} 題。點一張翻開</p></div>`;
-  game.querySelectorAll('.flip').forEach(b=>b.onclick=()=>pick(+b.dataset.i));
-  if(focus)game.querySelector('.ask [tabindex]').focus({preventScroll:true});
+
+/* ---- 聲音：鈴鐺＋木琴，用程式即時合成，帶一點回音 ---- */
+let ac,out;
+function audio(){
+  if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();
+    const lim=ac.createDynamicsCompressor(),wet=ac.createGain(),d=ac.createDelay(),fb=ac.createGain(),lp=ac.createBiquadFilter();
+    out=ac.createGain();out.gain.value=.9;d.delayTime.value=.19;fb.gain.value=.3;wet.gain.value=.28;lp.type='lowpass';lp.frequency.value=3200;
+    out.connect(lim);out.connect(d);d.connect(lp);lp.connect(fb);fb.connect(d);lp.connect(wet);wet.connect(lim);lim.connect(ac.destination);}
+  if(ac.state!=='running')ac.resume();return ac;
 }
-function pick(i){
-  const q=run[at],ok=i===q.a;res[at]=ok;
-  game.querySelectorAll('.flip').forEach(b=>{const n=+b.dataset.i;b.disabled=true;b.classList.add('open');if(n===q.a)b.classList.add('good');else if(n===i)b.classList.add('bad');b.setAttribute('aria-label',q.o[n][0]+' '+q.o[n][1]);});
-  game.querySelector('.ask p').innerHTML=fill(q.s,q.o[q.a][0]);
-  game.querySelector('.bar i.now').className=ok?'ok':'no';
-  game.querySelector('.say').innerHTML=`<div class="box"><img src="img/${ok?'joy':'quite'}.png" alt=""><p><strong>${ok?'答對了！':'差一點，是 '+q.o[q.a][0]}</strong>${q.t}</p></div><button type="button" class="btn">${at+1<run.length?'下一題':'看結果'}</button>`;
-  const n=game.querySelector('.say .btn');n.onclick=()=>{at++;at<run.length?show(true):end();};n.focus({preventScroll:true});
-  n.scrollIntoView({block:'nearest'});
+function tone(f,t,v,d,to,type='sine'){
+  const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+.01+t;o.type=type;o.frequency.setValueAtTime(f,s);if(to)o.frequency.exponentialRampToValueAtTime(to,s+d);
+  g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(v,s+.004);g.gain.exponentialRampToValueAtTime(.0001,s+d);o.connect(g).connect(out);o.start(s);o.stop(s+d+.02);
 }
+const bell=(f,t=0,v=.2,d=1)=>{tone(f,t,v,d);tone(f*3,t,v*.22,d*.35);tone(f*5.4,t,v*.08,d*.15);};
+const wood=(f,t=0,v=.3)=>{tone(f,t,v,.22);tone(f*4,t,v*.25,.07);};
+const snd=f=>(...a)=>{if(!sfx)return;try{audio();f(...a)}catch(e){}};
+const P=[523,587,659,784,880,1047,1175,1319,1568,1760];
+const S={
+  tap:snd(()=>wood(587)),
+  start:snd(()=>[523,659,784,1047].forEach((f,i)=>bell(f,i*.09,.16,.8))),
+  jump:snd(()=>tone(380,0,.13,.2,760)),
+  coin:snd(k=>{const f=P[Math.min(k,9)];bell(f*1.5,0,.12,.45);}),
+  yes:snd(()=>{const k=2**(Math.min(streak-1,5)/12);[784,988,1175].forEach((f,i)=>bell(f*k,i*.07,.18,1));}),
+  door:snd(()=>{wood(294);wood(392,.08);}),
+  bonk:snd(()=>{tone(170,0,.5,.25,70);wood(220,.02,.2);[659,554].forEach((f,i)=>bell(f,.25+i*.17,.1,.6));}),
+  win:snd(()=>{[523,659,784,1047,1319].forEach((f,i)=>bell(f,i*.12,.17,1.1));[523,784,1047,1319].forEach(f=>bell(f,.75,.12,2));})
+};
+const bgm=new Audio();bgm.preload='none';bgm.src='study-night.m4a';bgm.loop=true;bgm.volume=.35;
+
+/* ---- 固定外框，只建一次 ---- */
+game.innerHTML=`<div class="bar"><span class="cells"></span><button type="button" data-k="sfx">音效</button><button type="button" data-k="bgm">音樂</button></div>
+<div class="ask" aria-live="polite"><h2>小雞快跑！</h2><p>選對門，才跑得過去</p></div>
+<div class="scene"><canvas aria-hidden="true"></canvas><div class="hud"><img src="img/w-coin.png" alt="金幣"><b>0</b></div><span class="streak" hidden></span><div class="doors"></div>
+<div class="cover"><button type="button" class="btn" id="go">開始跑</button></div></div>
+<div class="say" role="status"></div><div class="end" hidden></div>`;
+const scene=$('.scene'),cv=$('canvas'),cx=cv.getContext('2d'),doors=$('.doors'),say=$('.say');
+const mark=()=>game.querySelectorAll('.bar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==='sfx'?sfx:!bgm.paused));
+bgm.onplay=bgm.onpause=mark;mark();
+$('.bar').addEventListener('click',e=>{const k=e.target.dataset.k;
+  if(k==='sfx'){sfx=!sfx;try{localStorage.setItem('sfx',sfx?'1':'0')}catch(e){}S.tap();mark();}
+  if(k==='bgm')bgm.paused?bgm.play().catch(mark):bgm.pause();});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)bgm.pause();});
+const cells=()=>{$('.cells').innerHTML=run.map((_,i)=>`<i class="${i<res.length?(res[i]?'ok':'no'):i===at?'now':''}"></i>`).join('');};
+
+/* ---- 世界：高度固定 340 單位，寬度看螢幕 ---- */
+const pic={};['run-a','run-b','w-coin','w-tree','w-cloud','w-mountain','w-house','w-farm','w-fence','w-flower','w-grass','w-flag','star'].forEach(n=>{const i=new Image();i.src='img/'+n+'.png';pic[n]=i;});
+const LANE=[212,326],DOORH=112,DOORW=136;
+let W=375,k=1,x=0,mode='idle',v=0,gate=null,lane=1,cy=LANE[1],hop=0,vy=0,t=0,wait=0,bits2=[],loot=[],got=0,seen=true,bump=0,flags=null;
+function size(){const r=scene.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);k=r.height/340;W=r.width/k;cv.width=r.width*d;cv.height=r.height*d;cx.setTransform(k*d,0,0,k*d,0,0);cx.imageSmoothingEnabled=true;scene.style.setProperty('--k',k);draw();}
+const chickX=()=>Math.min(W*.06+10,60),stopX=()=>Math.max(chickX()+104,W*.5-40);
+const mix=(a,b,p)=>`rgb(${a.map((c,i)=>Math.round(c+(b[i]-c)*p))})`;
+function put(n,X,bottom,h){const i=pic[n];if(i.naturalWidth)cx.drawImage(i,X,bottom-h,h*i.naturalWidth/i.naturalHeight,h);}
+/* 每一層用固定間隔重複，速度不同就有遠近感 */
+function layer(list,gap,rate){const off=x*rate,a=Math.floor((off-200)/gap),b=Math.ceil((off+W)/gap);for(let i=a;i<=b;i++){const o=list[((i%list.length)+list.length)%list.length];if(o)put(o[0],i*gap-off+(o[3]||0),o[1],o[2]);}}
+function draw(){
+  const p=run?Math.min(1,at/Math.max(1,run.length-1)):0;
+  cx.fillStyle=mix([150,214,236],[250,178,120],p);cx.fillRect(0,0,W,150);
+  cx.fillStyle=mix([190,232,240],[255,212,150],p);cx.fillRect(0,64,W,90);
+  cx.fillStyle=mix([255,240,170],[255,120,80],p);const sy=26+p*46;cx.fillRect(W*.7,sy,40,40);cx.fillRect(W*.7-6,sy+6,52,28);cx.fillRect(W*.7+6,sy-6,28,52);
+  layer([['w-cloud',52,34],null,['w-cloud',76,24]],150,.12);
+  layer([['w-mountain',138,78],['w-mountain',138,56,20]],120,.2);
+  cx.fillStyle=mix([150,196,92],[176,164,72],p);cx.fillRect(0,122,W,40);
+  layer([['w-tree',146,54],['w-house',146,58],['w-tree',142,44],null,['w-farm',148,66],['w-tree',146,50]],92,.45);
+  cx.fillStyle=mix([124,178,74],[150,142,58],p);cx.fillRect(0,140,W,200);
+  layer([['w-fence',160,24],['w-fence',160,24]],41,.7);
+  for(const y of LANE){
+    cx.fillStyle='#3B2320';cx.fillRect(0,y-20,W,34);cx.fillStyle='#E3B27A';cx.fillRect(0,y-17,W,28);cx.fillStyle='#CF9558';cx.fillRect(0,y+4,W,7);
+    cx.fillStyle='#B97E45';const o=((x%70)+70)%70;for(let X=-o;X<W;X+=70){cx.fillRect(X,y-8,14,4);cx.fillRect(X+36,y-1,8,4);}
+  }
+  layer([['w-flower',250,24],['w-grass',252,20,30],null,['w-grass',248,18],['w-flower',254,20,18]],96,1);
+  if(flags!=null){put('w-flag',flags-x,LANE[0]-10,90);put('w-flag',flags-x,LANE[1]-10,90);}
+  for(const c of loot)if(!c.hit){const w=26*Math.max(.25,Math.abs(Math.cos(t*4+c.x*.02))),i=pic['w-coin'];if(i.naturalWidth)cx.drawImage(i,c.x-x+13-w/2,c.y-26,w,26);}
+  const a=mode==='run'||mode==='pass'||mode==='finish',X=chickX()+bump,moving=v>20;
+  cx.fillStyle='rgba(59,35,32,.3)';cx.fillRect(X+20,cy-2,48-hop*.15,6);
+  const im=pic[moving&&hop<=0?(Math.floor(t*11)%2?'run-b':'run-a'):hop>0?'run-a':'run-b'];
+  if(im.naturalWidth){cx.save();const h=70,w=h*im.naturalWidth/im.naturalHeight,b=moving&&hop<=0?Math.abs(Math.sin(t*11*1.57))*4:0,sq=moving?1:1+Math.sin(t*4)*.02;
+    cx.translate(X+w/2,cy+2-hop-b);if(mode==='bonk')cx.rotate(-.16+Math.sin(t*9)*.05);cx.scale(1,sq);cx.drawImage(im,-w/2,-h,w,h);cx.restore();
+    if(mode==='bonk')for(let i=0;i<3;i++){const g=t*3.4+i*2.09,z=pic.star;if(z.naturalWidth)cx.drawImage(z,X+w/2-8+Math.cos(g)*34,cy-84+Math.sin(g)*8,16,16);}
+    if(a&&v>260){cx.fillStyle='#FFF9EE';for(let i=0;i<3;i++)cx.fillRect(X-16-((t*260+i*23)%34),cy-18-i*17,18,4);}}
+  for(const b of bits2){cx.globalAlpha=Math.min(1,b.l*2.5);cx.fillStyle=b.c;cx.fillRect(b.x,b.y,b.s,b.s);}cx.globalAlpha=1;
+}
+const puff=(X,Y,n,c,f=130)=>{if(!still)for(let i=0;i<n;i++)bits2.push({x:X,y:Y,vx:(Math.random()-.5)*f*2,vy:-Math.random()*f*1.3,s:4+Math.random()*5,l:.5+Math.random()*.4,c:c[i%c.length]});};
+function step(d){
+  t+=d;
+  const want=mode==='run'?(gate.pick==null?(gate.x-x>stopX()+2?150:0):430):mode==='pass'?330:mode==='finish'?260:mode==='idle'?90:0;
+  v+=(want-v)*Math.min(1,d*(want?6:14));if(still)v=0;
+  x+=v*d;cy+=(LANE[lane]-cy)*Math.min(1,d*11);
+  if(hop>0||vy>0){hop+=vy*d;vy-=1150*d;if(hop<=0){hop=vy=0;puff(chickX()+40,cy,4,['#E3B27A'],50);}}
+  bump+=(0-bump)*Math.min(1,d*7);
+  if(v>120&&hop<=0&&Math.random()<d*9)puff(chickX()+22,cy,1,['#E3B27A','#CF9558'],40);
+  for(const b of bits2){b.x+=b.vx*d;b.y+=b.vy*d;b.vy+=320*d;b.l-=d;}bits2=bits2.filter(b=>b.l>0);
+  if(gate){
+    if(mode==='run'&&gate.pick==null&&gate.x-x<=stopX()+3&&!gate.stopped){gate.stopped=true;say.innerHTML='<p class="tip">慢慢看，想好再選門</p>';}
+    if(mode==='run'&&gate.pick!=null&&(still||gate.x-x<chickX()+(gate.ok?96:80)))arrive();
+    doors.style.transform=`translate3d(${(gate.x-x)*k}px,0,0)`;doors.style.visibility=gate.x-x<-DOORW-20?'hidden':'';
+  }
+  if(mode==='pass'){
+    for(const c of loot)if(!c.hit){const X=c.x-x;if(X<chickX()+66&&X>chickX()-6&&Math.abs(cy-hop-24-(c.y-13))<38){c.hit=1;coins++;S.coin(got++);puff(X+13,c.y-13,5,['#FFDA5A','#FFF9EE'],90);hud();}}
+    wait-=d;if(wait<=0)next();
+  }
+  if(mode==='finish'){wait-=d;if(wait<=0)end();}
+}
+const hud=()=>{const b=$('.hud b');b.textContent=coins;if(!still)b.animate([{transform:'scale(1.5)'},{transform:'none'}],200);};
+let last=0;function loop(n){requestAnimationFrame(loop);const d=Math.min(.05,(n-last)/1000);last=n;if(seen&&mode!=='end'){step(d);draw();}}
+new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(scene);
+
+/* ---- 出題、選門、過關 ---- */
+function start(list){
+  run=list;at=0;res=[];streak=coins=0;x=0;loot=[];flags=null;gate=null;lane=1;hud();
+  $('.streak').hidden=true;$('.end').hidden=true;scene.hidden=say.hidden=$('.ask').hidden=false;$('.cover').hidden=true;size();S.start();ask();
+}
+function ask(){
+  const q=run[at],o=Math.random()<.5?[0,1]:[1,0];mode='run';got=0;
+  gate={x:x+(still?stopX():Math.max(W+20,stopX()+430)),pick:null,o};
+  $('.ask').innerHTML=`<h2>${q.h}</h2><p lang="en">${fill(q.s)}</p>`;
+  doors.innerHTML=o.map((i,n)=>`<button type="button" class="door" data-i="${i}" style="--y:${LANE[n]-DOORH}" aria-label="${n?'下面':'上面'}的門：${q.o[i][0]}"><span class="hole"></span><img src="img/w-door.png" alt=""><b lang="en">${q.o[i][0]}</b></button>`).join('');
+  doors.style.transform=`translate3d(${(gate.x-x)*k}px,0,0)`;doors.style.visibility='';
+  doors.querySelectorAll('button').forEach((b,n)=>b.onclick=()=>choose(n));
+  say.innerHTML='<p class="tip">點一扇門。點小雞可以跳起來吃金幣</p>';cells();
+}
+function choose(n){
+  if(mode!=='run'||gate.pick!=null)return;
+  gate.pick=n;gate.fast=!gate.stopped;gate.ok=gate.o[n]===run[at].a;lane=n;S.tap();
+  doors.querySelectorAll('button').forEach((b,i)=>{b.disabled=true;if(i===n)b.classList.add('sel');});
+}
+const info=(q,t1,btn)=>`<div class="box"><div class="duo">${q.o.map(([w,m,p],i)=>`<span class="${i===q.a?'hit':''}">${p?`<img src="img/${p}.png" alt="">`:'<i class="yn">Yes?<br>No?</i>'}<b lang="en">${w}</b><small>${m}</small></span>`).join('')}</div><p><strong>${t1}</strong>${q.t}</p></div>${btn||''}`;
+const open=n=>{doors.children[n].classList.add('open');S.door();};
+function arrive(){
+  const q=run[at],n=gate.pick;res[at]=gate.ok;$('.ask p').innerHTML=fill(q.s,q.o[q.a][0]);cells();
+  if(gate.ok){streak++;open(n);S.yes();puff(chickX()+110,LANE[n]-50,20,['#FFDA5A','#FFF9EE','#F5A6B5'],190);
+    if(streak>1){const s=$('.streak');s.hidden=false;s.textContent=`連對 ${streak} 題！`;if(!still)s.animate([{transform:'scale(.3)'},{transform:'scale(1.2)',offset:.6},{transform:'none'}],350);}
+    say.innerHTML=info(q,gate.fast?'答對了！快跑獎勵 ＋2':'答對了！');if(gate.fast){coins+=2;hud();}pass(5);
+  }else{streak=0;$('.streak').hidden=true;mode='bonk';v=0;bump=-16;S.bonk();puff(chickX()+80,LANE[n]-40,14,['#CF9558','#FFF9EE'],150);
+    if(!still)scene.animate([{transform:'translateX(-7px)'},{transform:'translateX(7px)'},{transform:'translateX(-4px)'},{transform:'none'}],260);
+    doors.children[n].classList.add('nope');doors.children[1-n].classList.add('sel');
+    say.innerHTML=info(q,`撞到門了，是 ${q.o[q.a][0]}`,'<button type="button" class="btn">換這扇門，繼續跑</button>');
+    const b=say.querySelector('.btn');b.onclick=()=>{b.remove();lane=1-n;open(1-n);doors.children[n].classList.remove('nope');pass(2);};b.focus({preventScroll:true});b.scrollIntoView({block:'nearest'});}
+}
+/* 門後面有金幣：低的跑過去就有，高的要跳 */
+function pass(n){
+  mode='pass';wait=still?2.6:n>2?3.6:2.4;loot=still?[]:Array.from({length:n},(_,i)=>({x:x+chickX()+300+i*88,y:LANE[lane]-(n>2&&(i===2||i===3)?74:6)}));
+}
+function next(){
+  at++;if(at<run.length)return ask();
+  mode='finish';wait=still?.3:1.9;gate=null;doors.innerHTML='';flags=x+W+10;say.innerHTML='<p class="tip">終點到了！</p>';S.win();
+}
+const jump=()=>{if(hop<=0&&!still&&(mode==='pass'||mode==='run'||mode==='finish')){vy=430;hop=.1;S.jump();}};
+cv.addEventListener('pointerdown',jump);
 function end(){
-  const miss=run.filter((_,i)=>!res[i]),n=run.length-miss.length;
-  game.innerHTML=`<div class="end"><div class="top"><img src="img/${miss.length?'proud':'win'}.png" alt=""><h2 tabindex="-1">${miss.length?`答對 ${n} 題，抓到 ${miss.length} 組！`:'全部答對！'}</h2><p>${miss.length?'只要記住下面這幾組就好。':'過幾天再來一次，還記得就是真的會了。'}</p></div>
-  ${miss.length?`<ul class="miss">${miss.map(q=>`<li><b lang="en">${q.g}</b><br>${q.t}</li>`).join('')}</ul><button type="button" class="btn" id="re">再練這 ${miss.length} 組</button>`:''}
+  mode='end';const miss=run.filter((_,i)=>!res[i]),n=run.length-miss.length,full=run===ALL,rec=full&&coins>best;
+  if(rec){best=coins;try{localStorage.setItem('best',best)}catch(e){}}
+  scene.hidden=say.hidden=$('.ask').hidden=true;const e=$('.end');e.hidden=false;
+  e.innerHTML=`<div class="top"><img src="img/${miss.length?'proud':'win'}.png" alt=""><h2 tabindex="-1">${miss.length?`答對 ${n} 題，抓到 ${miss.length} 組！`:'全部答對！'}</h2><p class="gold"><img src="img/w-coin.png" alt="">${coins} 枚金幣${full?(rec?'，新紀錄！':`，最高 ${best} 枚`):''}</p><p>${miss.length?'只要記住下面這幾組就好。':'過幾天再來一次，還記得就是真的會了。'}</p></div>
+  ${miss.length?`<ul class="miss">${miss.map(q=>`<li><b lang="en">${q.g}</b><br>${q.t}</li>`).join('')}</ul><button type="button" class="btn" id="re">再跑這 ${miss.length} 組</button>`:''}
   <a class="btn${miss.length?' alt':''}" href="${APP}">用煉單雞練更多組</a>
   <a class="btn alt" href="practice-01.pdf">下載免費練習單</a>
-  <button type="button" class="btn alt" id="all">從頭再玩一次</button></div>`;
-  if(miss.length)document.getElementById('re').onclick=()=>{start(miss);top0();};
-  document.getElementById('all').onclick=()=>{start(ALL);top0();};
-  game.querySelector('h2').focus({preventScroll:true});top0();
+  <button type="button" class="btn alt" id="all">從頭再跑一次</button>`;
+  if(miss.length)$('#re').onclick=()=>{scrollTo(0,0);start(miss);};
+  $('#all').onclick=()=>{scrollTo(0,0);start(ALL);};
+  e.querySelector('h2').focus({preventScroll:true});scrollTo(0,0);if(!miss.length)confetti();
 }
-const top0=()=>window.scrollTo(0,0);
-start(ALL);
+const C=['#FFDA5A','#C23F23','#7FC4EE','#8DB255','#F5A6B5'],R=(a,b)=>a+Math.random()*(b-a);
+function confetti(){if(still)return;for(let i=0;i<70;i++){const e=document.createElement('i');e.className='burst';e.style.cssText=`left:${R(0,100)}vw;top:-24px;width:${i%2?10:14}px;height:${i%2?18:10}px;background:${C[i%5]}`;document.body.append(e);e.animate([{transform:'none'},{transform:`translate(${R(-80,80)}px,${innerHeight+60}px) rotate(${R(-900,900)}deg)`}],{duration:R(1800,3400),delay:R(0,900),easing:'linear',fill:'backwards'}).onfinish=()=>e.remove();}}
+$('#go').onclick=()=>start(ALL);
+run=ALL;at=0;res=[];cells();addEventListener('resize',()=>{if(mode!=='end')size();});Object.values(pic).forEach(i=>i.onload=()=>{if(mode!=='end')draw();});size();
+requestAnimationFrame(n=>{last=n;loop(n);});
 </script>
 </body>
 </html>
